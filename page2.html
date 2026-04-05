@@ -1,0 +1,76 @@
+<!DOCTYPE html> 
+<html>
+<head>
+  <title>Stage 2</title>
+  <style>
+  body {
+    background: white;
+    color: #a074c7;
+    font-family: monospace;
+    text-align: center;
+    margin-top: 120px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  input {
+    padding: 10px;
+    font-size: 16px;
+    width: 250px;
+    text-align: center;
+  }
+
+  button {
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+
+  img {
+    width: 300px;
+    border: 2px solid black;
+    margin-top: 20px;
+  }
+</style>
+</head>
+
+<body style="text-align:center; margin-top:100px;">
+
+<h1>Stage 2 Unlocked 🔓</h1>
+
+<p>Nice! I wonder why there's a dog here...</p>
+
+<img src="dog.png" alt="clue image" style="width:300px; border:2px solid black;">
+
+<br><br>
+
+<a href="dog.png" download>
+  <button>Download Image</button>
+</a>
+
+<br><br>
+
+<input id="password2" placeholder="Enter next password">
+<button onclick="checkStage2()">Submit</button>
+
+<script>
+function checkStage2() {
+  let input = document.getElementById("password2").value;
+
+  if (input === atob("Zm91bmRpdDQ3NA==")) {
+    window.location.href = "page3.html";
+  } else {
+    alert("Wrong");
+  }
+}
+</script>
+
+
+</body>
+</html>

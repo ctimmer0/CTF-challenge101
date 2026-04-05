@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stage 3</title>
+
+  <style>
+    body {
+      background: white;
+      color: #a074c7;
+      font-family: monospace;
+      text-align: center;
+      margin-top: 120px;
+    }
+
+    input {
+      padding: 10px;
+      font-size: 16px;
+      width: 250px;
+      text-align: center;
+    }
+
+    button {
+      padding: 10px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    #msg {
+      margin-top: 20px;
+      color: red;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>FINAL TERMINAL ACCESS</h1>
+<p>Enter password to continue</p>
+
+<input type="text" id="pw" placeholder="enter password">
+<br>
+<button onclick="check()">ENTER</button>
+
+<div id="msg"></div>
+
+<script>
+
+const noise1 = "system_log";
+const noise2 = "error_cache";
+const noise3 = "debug_trace";
+const noise4 = "null_value";
+const noise5 = "unused_packet";
+const m1 = "tricked you!";
+const m2 = "that one was fake";
+const m3 = "try again or inspect the page";
+
+const foundmsg = m1 + " — " + m2 + " — " + m3;
+
+const part1 = "real_";
+const junk = "unused_value";
+const part2 = "password";
+const part3 = "333";
+
+const password = part1 + part2 + part3;
+
+function check() {
+  const input = document.getElementById("pw").value;
+  const msg = document.getElementById("msg");
+
+  if (input === "password693") {
+    msg.style.color = "orange";
+    msg.innerText = foundmsg;
+  }
+
+  else if (input === password) {
+    window.location.href = "win.html";
+  }
+
+  else {
+    msg.style.color = "red";
+    msg.innerText = "ERROR: incorrect password";
+  }
+}
+
+</script>
+
+</body>
+</html>
